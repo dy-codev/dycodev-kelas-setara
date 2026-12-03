@@ -543,6 +543,46 @@ export const informatikaSyllabusData = [
             <p>Silakan kerjakan kuis interaktif di bawah ini untuk menguji pemahamanmu mengenai Dampak Sosial Informatika.</p>
             `
       },
+      {
+        id: 503,
+        title: 'Hak Kekayaan Intelektual',
+        type: 'theory',
+        duration: '2 JP',
+        isCompleted: false,
+        externalVideoUrl: null,
+        externalLinks: [
+          { title: null, url: null, type: null },
+          { title: null, url: null, type: null }
+        ],
+        pdfUrl: null,
+        slideUrl: null,
+        videoUrl: 'https://www.youtube.com/watch?v=v5skA_fUrQ4',
+        // markdownUrl: '/materi/informatika/pengantar-dampak-sosial-informatika.md',
+        component: markRaw(defineAsyncComponent(() => import('../materi/informatika/hak-kekayaan-intelektual.md'))),
+        content: null
+      },
+      {
+        id: 504,
+        title: 'Quiz: Dampak Sosial Informatika 2',
+        type: 'practice',
+        duration: '1 JP',
+        isCompleted: false,
+        externalVideoUrl: null,
+        externalLinks: [
+          { title: null, url: null, type: null },
+          { title: null, url: null, type: null }
+        ],
+        pdfUrl: null,
+        slideUrl: null,
+        videoUrl: null,
+        practiceUrl: '/kuis/informatika/kuis-dsi-2.html',
+        markdownUrl: '/materi/informatika/quiz-mengenal-perangkat-keras.md',
+        content: `
+            <h3>Uji Pemahaman Dampak Sosial Informatika</h3>
+            <p>Silakan kerjakan kuis interaktif di bawah ini untuk menguji pemahamanmu mengenai Dampak Sosial Informatika.</p>
+            `
+      },
+      
     ]
   },
   {
