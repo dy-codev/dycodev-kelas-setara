@@ -601,7 +601,7 @@ export const informatikaSyllabusData = [
           { title: null, url: null, type: null },
           { title: null, url: null, type: null }
         ],
-        pdfUrl: null,
+        pdfUrl: 'https://drive.google.com/file/d/16WMNuJtspWGxse9wjqN01_UPnlM5HEsH/preview',
         slideUrl: null,
         videoUrl: null,
         // markdownUrl: '/materi/informatika/penilaian-sas-ganjil.md',
